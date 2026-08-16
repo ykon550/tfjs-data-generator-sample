@@ -1,3 +1,5 @@
+
+
 # tfjs-data-generator-sample
 Sample code for tf.data.generator and fitDataset() of tensorflow.js
 
@@ -13,7 +15,7 @@ $ node dist/index.js
 ```
 1. Build this typescript source
 2. create test dataset files
-3. build model and learn with `tf.data.generator` and `fitDataSet()`
+3. build model and learn with `tf.data.generator` and `fitDataset()`
 
 # Sample exercise for TensorFlow
 Regression model to predict 1 value given 4 arguments value.  
